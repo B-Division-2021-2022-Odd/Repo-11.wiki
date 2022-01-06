@@ -12,3 +12,9 @@
 |8|What should be the power source for model?|Baterry based| objective|
 |9| Do you need dual battery  operated model?|single baterry|constraint|
 |10|should the modal have 50m water resistant capacity?|yes|constraint|
+|11|what type of matirial is used to make |cardboard |objective|
+|12|what should be the cost of the model|Rs 1000|contraint|
+|13|colour of the model |2 colour|contraint|
+|14|should visually appealing|yes|objective|
+|15|durable of the model|yes, 2 months|objective|
+
