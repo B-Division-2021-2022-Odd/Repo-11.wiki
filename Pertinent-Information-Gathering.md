@@ -5,7 +5,7 @@
 |2|Abhishek Nayakawadi|01fe21bcv030|204|8088864384|
 |3|Mrutyunjay Pujar|01fe21bme040|240|9620823590|
 |4|Manikanta Sutagatti|01fe21bme041|241|6362594835|
-|5|
+|5|Devaraj Ojanahalli|01fe21bme032|232|9964142440|
 # Pertinent Information Gathering
 ## Need Statement
 ***INTERACTIVE SCIENCE MODEL***
