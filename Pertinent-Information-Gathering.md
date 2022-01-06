@@ -17,3 +17,4 @@ A visually appealling interactive science model for museum presentation
 |2|Kinetic string sculpture|Lightweighted and flexible wires ,Light for decoration, Sting for suspension|Works randomly on flow of wind|https://www.thisiscolossal.com/wp-content/uploads/2018/07/SqaureWaveTwoUP.jpg
 |3|Hydrolyic powered magic track|Cardboard/Plastic,Plastic cars,Pipe,Vacuum Tube|When the vacuum tube pull out the air the bridges will adjust according to our commands|https://youtu.be/IOyJzovPaXA|
 |4|Caterpillar automata toy|Cardboard,glue gun,pulley|When pulley rotates the cardbord components start to align and form wave in a particular fashion|[https://youtu.be/fUl4PJ-Ca2o](card)|
+|5|Gravity powered car|Popsicle sticks,chopsticks,straws,bottle caps,2 feet fishing wire,smallweight,glue|It works on the law of gravity|https://www.youtube.com/watch?v=0FGD8IAt1Ds |
