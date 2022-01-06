@@ -1,1 +1,16 @@
-# TEAM INFORMATION
+# Team Information
+|Sl No|Student Name|Student USN|Roll No|Contact No|
+|-----|------------|-----------|-------|----------|
+|1|Varun Doddamani|01fe21bar016|266|8073906976|
+|2|
+|3|
+|4|
+|5|
+# Pertinent Information Gathering
+## Need Statement
+***INTERACTIVE SCIENCE MODEL***
+
+A visually appealling interactive science model for museum presentation
+|Sl No|Project Name|Components|Mechanism/Principle|Links|
+|-----|------------|----------|-------------------|-----|
+|1|Escalator Model|*Corrugared/CardBoard sheet 415mm x 210mm,*Cutter,*
