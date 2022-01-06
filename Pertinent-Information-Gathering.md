@@ -2,7 +2,7 @@
 |Sl No|Student Name|Student USN|Roll No|Contact No|
 |-----|------------|-----------|-------|----------|
 |1|Varun Doddamani|01fe21bar016|266|8073906976|
-|2|
+|2|Abhishek Nayakawadi|01fe21bcv030|204|8088864384|
 |3|
 |4|
 |5|
