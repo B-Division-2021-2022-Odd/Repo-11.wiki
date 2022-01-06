@@ -14,6 +14,6 @@ A visually appealling interactive science model for museum presentation
 |Sl No|Project Name|Components|Mechanism/Principle|Links|
 |-----|------------|----------|-------------------|-----|
 |1|Escalator Model|* Corrugared/CardBoard sheet 415mm x 210mm,Cutter,Pencil,Ruler,Glue,Compass,Toothpicks,Thermocol,62mm length platic stick,30 rpm motor,On/Off Switch,Li-On Battery,Wires|Works on a simple mechanized motor operated gears|[Craftsody, 3 July 2020, How it works: Escalator Model](https://www.youtube.com/watch?v=DtnYpSRSnew)|
-|2|
+|2|Kinetic string sculpture|Lightweighted and flexible wires ,Light for decoration, Sting for suspension|Works randomly on flow of wind|https://www.thisiscolossal.com/wp-content/uploads/2018/07/SqaureWaveTwoUP.jpg
 |3|Hydrolyic powered magic track|Cardboard/Plastic,Plastic cars,Pipe,Vacuum Tube|When the vacuum tube pull out the air the bridges will adjust according to our commands|https://youtu.be/IOyJzovPaXA|
 |4|Caterpillar automata toy|Cardboard,glue gun,pulley|When pulley rotates the cardbord components start to align and form wave in a particular fashion|[https://youtu.be/fUl4PJ-Ca2o](card)|
