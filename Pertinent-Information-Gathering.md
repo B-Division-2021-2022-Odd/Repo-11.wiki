@@ -13,4 +13,5 @@
 A visually appealling interactive science model for museum presentation
 |Sl No|Project Name|Components|Mechanism/Principle|Links|
 |-----|------------|----------|-------------------|-----|
-|1|Escalator Model|* Corrugared/CardBoard sheet 415mm x 210mm,Cutter,Pencil,Ruler,Glue,Compass,Toothpicks,Thermocol,62mm length platic stick,30 rpm motor,On/Off Switch,Li-On Battery,Wires|Works on a simple mechanized motor operated gears|
+|1|Escalator Model|* Corrugared/CardBoard sheet 415mm x 210mm,Cutter,Pencil,Ruler,Glue,Compass,Toothpicks,Thermocol,62mm length platic stick,30 rpm motor,On/Off Switch,Li-On Battery,Wires|Works on a simple mechanized motor operated gears|[Craftsody, 3 July 2020, How it works: Escalator Model](https://www.youtube.com/watch?v=DtnYpSRSnew)|
+|2|
