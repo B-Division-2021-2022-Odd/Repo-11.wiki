@@ -13,4 +13,4 @@
 A visually appealling interactive science model for museum presentation
 |Sl No|Project Name|Components|Mechanism/Principle|Links|
 |-----|------------|----------|-------------------|-----|
-|1|Escalator Model|*Corrugared/CardBoard sheet 415mm x 210mm,*Cutter,*
+|1|Escalator Model|* Corrugared/CardBoard sheet 415mm x 210mm,Cutter,Pencil,Ruler,Glue,Compass,Toothpicks,Thermocol,62mm length platic stick,30 rpm motor,On/Off Switch,Li-On Battery,Wires|Works on a simple mechanized motor operated gears|
