@@ -7,3 +7,8 @@
 |3|Should the model be portable?|Yes,it can be|Objective|
 |4|What is the deadline for completing the model?|3 months|Constraint|
 |5|Should the project be child safe|Yes|Objective|
+|6|Should you require any additional features?|yes,require light music|function|
+|7|Do you want portable or fixed model?|portable|objective|
+|8|What should be the power source for model?|Baterry based| objective|
+|9| Do you need dual battery  operated model?|single baterry|constraint|
+|10|should the modal have 50m water resistant capacity?|yes|constraint|
