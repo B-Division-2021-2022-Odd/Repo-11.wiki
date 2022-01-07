@@ -8,11 +8,35 @@
 |4|What is the deadline for completing the model?|3 months|Constraint|
 |5|Should the project be child safe?|Yes|Objective|
 |6|Should you require any additional features?|yes,require light,music|function|
-|8|What should be the power source for model?|Battery based| objective|
-|10|should the modal have 50m water resistant capacity?|yes|constraint|
-|11|what type of material is used to make |cardboard |objective|
-|12|what should be the cost of the model|Rs 3000|contraint|
-|13|colour of the model |Any colour|contraint|
-|14|should visually appealing|yes|objective|
+|7|What should be the power source for model?|Battery based| objective|
+|8|what type of material is used to make |cardboard |objective|
+|9|what is the budget?|Rs 3000|contraint|
+|10|colour of the model |Any colour|contraint|
+|11|should visually appealing|yes|objective|
+## Identifying Clients Objectives
+### _Prepare a list of design objectives_
+|Table:-2 Objectives identified|
+|------------------------------|
 
+|Sl No|Objectives|
+|-----|----------|
+|1.|Serve as showpiece|
+|2.|The model has to be portable|
+|3.|The model should be child safe|
+|4.|The model should be automatic|
+|5.|The model should be luminous|
+## Problem defination 
+Design a model that serves as a showpiece and is portable,child safe,automatic,and luminous.
+## Identifying Clients Constraints
+### _Prepare a list of Constraints_
+|Table:-3 Constraints identified|
+|-------------------------------|
+
+|Sl No|Constraints|
+|-----|-----------|
+|1.|The volume of the model should be 2 cubic feet.|
+|2.|The deadline to complete the model is 3 months.|
+|3.|The budget to construct the model is Rs.3000|
+## Problem defination
+Construct the model of size 2 cubic feet within 3months under the budget of Rs.3000
 
