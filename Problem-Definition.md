@@ -13,6 +13,8 @@
 |9|what is the budget?|Rs 3000|contraint|
 |10|colour of the model |Any colour|contraint|
 |11|should visually appealing|yes|objective|
+|12|accept the user input|yes|funtion|
+|13|the model used friendly|yes|function|
 ## Identifying Clients Objectives
 ### _Prepare a list of design objectives_
 |Table:-2 Objectives identified|
@@ -26,7 +28,7 @@
 |4.|The model should be automatic|
 |5.|The model should be luminous|
 ## Problem defination 
-Design a model that serves as a showpiece and is portable,child safe,automatic,and luminous.
+the Design a model that serves as a showpiece and is portable,child safe,automatic,and luminous.
 ## Identifying Clients Constraints
 ### _Prepare a list of Constraints_
 |Table:-3 Constraints identified|
@@ -38,20 +40,25 @@ Design a model that serves as a showpiece and is portable,child safe,automatic,a
 |2.|The deadline to complete the model is 3 months.|
 |3.|The budget to construct the model is Rs.3000|
 ## Problem defination
-Construct the model of size 2 cubic feet within 3months under the budget of Rs.
+Construct the model of size 2 cubic feet within 3months under the budget of Rs.3000
 
-### identifying the clints funtions
+### identifying the clie### ### ### nts funtions
 
-###_prepare a list of disign funtions
+### _prepare a list of disign functions### ### 
 
 |Table:-3 objectives identified|
 |------------------------------|
 
-|S NO|objectives|
+|S NO|functions|
 |-----|----------|
-|1.|
-|2.|  
+|1.| the model has additional feature|
+|2.|Accept the user input| 
+|3.|The used friendy show piece|
 
+## problem defnition
+the Design a model that serves as a showpiece and is portable,child safe,automatic,and luminous  
+and Construct the model of size 2 cubic feet within 3months under the budget of Rs.3000
+the model has additional feature and accept the user input,model used friendly
  
 
  
