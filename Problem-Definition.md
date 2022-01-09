@@ -28,7 +28,7 @@
 |4.|The model should be automatic|
 |5.|The model should be luminous|
 ## Problem defination 
-the Design a model that serves as a showpiece and is portable,child safe,automatic,and luminous.
+the Detsign a model that serves as a showpiece and is portable,child safe,automatic,and luminous.
 ## Identifying Clients Constraints
 ### _Prepare a list of Constraints_
 |Table:-3 Constraints identified|
