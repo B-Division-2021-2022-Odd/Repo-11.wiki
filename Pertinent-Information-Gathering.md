@@ -19,3 +19,6 @@ A visually appealling interactive science model for museum presentation
 |4|Caterpillar automata toy|Cardboard,glue gun,pulley|When pulley rotates the cardbord components start to align and form wave in a particular fashion|[https://youtu.be/fUl4PJ-Ca2o](card)|
 |5|Gravity powered car|Popsicle sticks,chopsticks,straws,bottle caps,2 feet fishing wire,smallweight,glue|It works on the law of gravity.|https://www.youtube.com/watch?v=0FGD8IAt1Ds |
 |6|Butterfly automata|Cardboard,Icecream sticks,Metal bolt,Electric cable|It works by following a predetermined sequence of operations.|https://www.instructables.com/Butterfly-Automata/ |
+## More information:
+# 1.Escalator Model
+![](C:\Users\Varun\Desktop)
