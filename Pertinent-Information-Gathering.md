@@ -22,4 +22,3 @@ A visually appealling interactive science model for museum presentation
 ## More information:
 # 1.Escalator Model
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzg0xn2-QqyD7Wo9S9m-2KZv38YOCkYMdthg&usqp=CAU)
-!3.(https://images.app.goo.gl/V3AYuS8EFjhQJpfd6)
