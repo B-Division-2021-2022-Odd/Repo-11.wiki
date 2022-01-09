@@ -1,4 +1,4 @@
-# Question And Answer
+# # # # Question And Answer
 ## Table 1
 |Sl No|Questions|Answer|Objective/Function/Constraint|
 |-----|---------|------|-----------------------------|
@@ -38,5 +38,20 @@ Design a model that serves as a showpiece and is portable,child safe,automatic,a
 |2.|The deadline to complete the model is 3 months.|
 |3.|The budget to construct the model is Rs.3000|
 ## Problem defination
-Construct the model of size 2 cubic feet within 3months under the budget of Rs.3000
+Construct the model of size 2 cubic feet within 3months under the budget of Rs.
 
+### identifying the clints funtions
+
+###_prepare a list of disign funtions
+
+|Table:-3 objectives identified|
+|------------------------------|
+
+|S NO|objectives|
+|-----|----------|
+|1.|
+|2.|  
+
+ 
+
+ 
