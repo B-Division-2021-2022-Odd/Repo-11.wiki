@@ -21,4 +21,4 @@ A visually appealling interactive science model for museum presentation
 |6|Butterfly automata|Cardboard,Icecream sticks,Metal bolt,Electric cable|It works by following a predetermined sequence of operations.|https://www.instructables.com/Butterfly-Automata/ |
 ## More information:
 # 1.Escalator Model
-![](C:\Users\Varun\Desktop)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzg0xn2-QqyD7Wo9S9m-2KZv38YOCkYMdthg&usqp=CAU)
