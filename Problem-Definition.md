@@ -42,11 +42,11 @@ the Design a model that serves as a showpiece and is portable,child safe,automat
 ## Problem defination
 Construct the model of size 2 cubic feet within 3months under the budget of Rs.3000
 
-### identifying the clie### ### ### nts funtions
+### identifying the clints funtions
 
-### _prepare a list of disign functions### ### 
+### _prepare a list of disign functions 
 
-|Table:-3 objectives identified|
+|Table:-3 funtions identified|
 |------------------------------|
 
 |S NO|functions|
