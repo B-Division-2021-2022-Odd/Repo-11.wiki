@@ -1,4 +1,4 @@
-# # # # Question And Answer
+# Question And Answer
 ## Table 1
 |Sl No|Questions|Answer|Objective/Function/Constraint|
 |-----|---------|------|-----------------------------|
