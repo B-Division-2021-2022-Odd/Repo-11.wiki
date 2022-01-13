@@ -18,7 +18,7 @@ A visually appealling interactive science model for museum presentation
 |3|Hydrolyic powered magic track|Cardboard/Plastic,Plastic cars,Pipe,Vacuum Tube|When the vacuum tube pull out the air the bridges will adjust according to our commands|https://youtu.be/IOyJzovPaXA|
 |4|Caterpillar automata toy|Cardboard,glue gun,pulley|When pulley rotates the cardbord components start to align and form wave in a particular fashion|[https://youtu.be/fUl4PJ-Ca2o](card)|
 |5|Gravity powered car|Popsicle sticks,chopsticks,straws,bottle caps,2 feet fishing wire,smallweight,glue|It works on the law of gravity.|https://www.youtube.com/watch?v=0FGD8IAt1Ds |
-|6|Butterfly automata|Cardboard,Icecream sticks,Metal bolt,Electric cable|It works by following a predetermined sequence of operations.|https://www.instructables.com/Butterfly-Automata/ |
+|6|Butterfly automata|Cardboard,Icecream sticks,Metal bolt,Electric cable|It works by following a predetermined sequence of operations.|[EHC Gear ,Jul 20,2018.Cardboard Butterfly Automata](https://youtu.be/PHzZjUK9BuQ)
 ## More information:
 # 1.Escalator Model
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzg0xn2-QqyD7Wo9S9m-2KZv38YOCkYMdthg&usqp=CAU)
