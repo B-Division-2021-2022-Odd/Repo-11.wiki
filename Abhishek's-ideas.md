@@ -1,4 +1,0 @@
-|Sl.No|Project/Idea|Functions/Works|Components|Mechanisms/Principles|Link|
-|-----|------------|---------------|----------|---------------------|----|
-|01|Security System for Home|Overall Protection of home|Laser,Alarm,Sensors,LDR|When fire brokes out we will get alerted through over smartphone and when someone tresspass through our home without autentication alarm starts to ring alerting the public|[https://youtu.be/QQ7ahDZz61M](Home)|
-|02|Watering using solar power|Automatic watering of plants|Cardboard,Solar plate 12V,Connecting wires,Solder,9V mini DC water pump|Connect the terinals from the solar plate with the two terminals of the pump through a switch,when solar plate absorbs solar energy converts that energy inti mchanical energy|[https://youtu.be/EMU9VSweJzc](WP)|
